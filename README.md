@@ -49,6 +49,24 @@ A local product barcode console built with PHP for XAMPP. Scan barcodes with a c
 | History | `history.php` | Full scan log |
 | Manual | `about.php` | User guide + PHP/CSS/JS usage stats |
 
+## Screenshots
+
+### Home
+
+![Home page](screenshots/home.png)
+
+### Scan
+
+![Scan page](screenshots/scan.png)
+
+### History
+
+![History page](screenshots/history.png)
+
+### Manual
+
+![Manual page](screenshots/manual-full.png)
+
 ## Sample barcodes
 
 Use these to test lookups:
@@ -87,6 +105,7 @@ Product_Scan/
 │   ├── js/app.js
 │   ├── js/scan.js
 │   └── img/scan-panel.svg
+├── screenshots/          # README page previews
 └── data/
     └── history.json      # Local scan history
 ```
