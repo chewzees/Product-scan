@@ -51,21 +51,7 @@ A local product barcode console built with PHP for XAMPP. Scan barcodes with a c
 
 ## Screenshots
 
-### Home
-
-![Home page](screenshots/home.png)
-
-### Scan
-
 ![Scan page](screenshots/scan.png)
-
-### History
-
-![History page](screenshots/history.png)
-
-### Manual
-
-![Manual page](screenshots/manual-full.png)
 
 ## Sample barcodes
 
